@@ -2,9 +2,25 @@
 
 An interactive recorded walkthrough of the hands-on demo from the
 "MLOps with MMF and MLflow" talk, built with
-[rehearseur](https://github.com/lbruand/rehearseur) for annotated playback. The demo
-itself lives in [`mmf-mlops/demo`](../mmf-mlops/demo); this replay follows its
-`RUNBOOK.md`, scenes 1 to 7.
+[rehearseur](https://github.com/lbruand/rehearseur) for annotated playback. It follows
+the demo runbook, scenes 1 to 7 (the demo code is in a separate, private repository).
+
+## Live replay
+
+**[https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/)**
+
+Jump straight to a moment with a deep link:
+
+| Bookmark | Link |
+|---|---|
+| One bundle, four jobs | [`#intro`](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/#intro) |
+| Demand collapses on 1 March | [`#shock-result`](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/#shock-result) |
+| Local models live in a Delta table | [`#local-models`](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/#local-models) |
+| Every forecast meets its actual | [`#forecast-vs-actual`](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/#forecast-vs-actual) |
+| The shock shows up on the dashboard | [`#dashboard`](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/#dashboard) |
+| The alert query is specific | [`#alert`](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/#alert) |
+| No promotion: the selection adapts | [`#selection-result`](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/#selection-result) |
+| The honest split | [`#wrap`](https://lbruand-db.github.io/mmf-mlops-demo-rehearseur/#wrap) |
 
 What it shows, on M5 data with an injected shock on a spare-parts family:
 
