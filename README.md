@@ -38,7 +38,7 @@ timestamps in `public/mmf_mlops_demo.annotations.md`.
 mmf-mlops-demo-rehearseur/
 ├── src/App.jsx                         # RrwebPlayer with the recording and annotations
 └── public/
-    ├── mmf_mlops_demo.json.gz          # rrweb recording, gzipped (about 5 min)
+    ├── mmf_mlops_demo.json             # rrweb recording (about 5 min)
     └── mmf_mlops_demo.annotations.md   # 10 bookmarks in 4 sections
 ```
 
